@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "categories": [
+    {
+      "id": "PLNtmkGTARAzM",
+      "name": "Before Vs After",
+      "emoji": "▶️",
+      "slug": "before-vs-after",
+      "count": 1,
+      "videos": [
+        {
+          "id": "SGSYraeUNXE",
+          "title": "My latest edit for my client #editing #behindtheedit #fyp",
+          "description": "My latest edit for a client and it was a great working with her and I learned a lot during the process\n\nI got to learn i",
+          "thumbnail": "https://i.ytimg.com/vi/SGSYraeUNXE/hqdefault.jpg",
+          "published": "2026-12-03",
+          "embed": "https://www.youtube.com/embed/SGSYraeUNXE",
+          "url": "https://www.youtube.com/shorts/SGSYraeUNXE"
+        }
+      ]
+    },
     {
       "id": "PLCkeVi6r5sNY",
       "name": "AI MOTION VIDEO",
@@ -69,7 +87,7 @@
       "name": "Informative",
       "emoji": "📚",
       "slug": "informative",
-      "count": 3,
+      "count": 4,
       "videos": [
         {
           "id": "aRF67MGD6ig",
@@ -97,6 +115,15 @@
           "published": "2026-06-26",
           "embed": "https://www.youtube.com/embed/ZiBjJnQTVvE",
           "url": "https://www.youtube.com/shorts/ZiBjJnQTVvE"
+        },
+        {
+          "id": "vrwobfBgh7A",
+          "title": "Edit For a Edutech Company",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/vrwobfBgh7A/hqdefault.jpg",
+          "published": "2026-12-03",
+          "embed": "https://www.youtube.com/embed/vrwobfBgh7A",
+          "url": "https://www.youtube.com/shorts/vrwobfBgh7A"
         }
       ]
     }
