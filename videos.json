@@ -78,8 +78,17 @@
       "name": "Real Estate",
       "emoji": "🏠",
       "slug": "real-estate",
-      "count": 1,
+      "count": 3,
       "videos": [
+        {
+          "id": "BVDixvwQDJQ",
+          "title": "Varsity Luxury Edit",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/BVDixvwQDJQ/hqdefault.jpg",
+          "published": "2026-12-21",
+          "embed": "https://www.youtube.com/embed/BVDixvwQDJQ",
+          "url": "https://www.youtube.com/shorts/BVDixvwQDJQ"
+        },
         {
           "id": "cGz7cW6yQHY",
           "title": "Real  estate video edit for a client",
@@ -88,6 +97,15 @@
           "published": "2026-08-30",
           "embed": "https://www.youtube.com/embed/cGz7cW6yQHY",
           "url": "https://www.youtube.com/shorts/cGz7cW6yQHY"
+        },
+        {
+          "id": "Gm4aIFU2nhw",
+          "title": "WestValley Edit",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/Gm4aIFU2nhw/hqdefault.jpg",
+          "published": "2026-12-21",
+          "embed": "https://www.youtube.com/embed/Gm4aIFU2nhw",
+          "url": "https://www.youtube.com/shorts/Gm4aIFU2nhw"
         }
       ]
     },
