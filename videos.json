@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "PLNtmkGTARAzM",
@@ -114,8 +114,26 @@
       "name": "Informative",
       "emoji": "📚",
       "slug": "informative",
-      "count": 7,
+      "count": 8,
       "videos": [
+        {
+          "id": "0Y-GP4aFUoA",
+          "title": "Resume keywords",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/0Y-GP4aFUoA/hqdefault.jpg",
+          "published": "2026-12-17",
+          "embed": "https://www.youtube.com/embed/0Y-GP4aFUoA",
+          "url": "https://www.youtube.com/shorts/0Y-GP4aFUoA"
+        },
+        {
+          "id": "UotK-rQbaPs",
+          "title": "RoadMap",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/UotK-rQbaPs/hqdefault.jpg",
+          "published": "2026-12-17",
+          "embed": "https://www.youtube.com/embed/UotK-rQbaPs",
+          "url": "https://www.youtube.com/shorts/UotK-rQbaPs"
+        },
         {
           "id": "PYADbmp-l68",
           "title": "AI MODELS",
@@ -162,22 +180,13 @@
           "url": "https://www.youtube.com/shorts/ZiBjJnQTVvE"
         },
         {
-          "id": "UotK-rQbaPs",
-          "title": "RoadMap",
+          "id": "Xk0ft6J2EHA",
+          "title": "SkyDive",
           "description": "",
-          "thumbnail": "https://i.ytimg.com/vi/UotK-rQbaPs/hqdefault.jpg",
-          "published": "2026-12-17",
-          "embed": "https://www.youtube.com/embed/UotK-rQbaPs",
-          "url": "https://www.youtube.com/shorts/UotK-rQbaPs"
-        },
-        {
-          "id": "0Y-GP4aFUoA",
-          "title": "Resume keywords",
-          "description": "",
-          "thumbnail": "https://i.ytimg.com/vi/0Y-GP4aFUoA/hqdefault.jpg",
-          "published": "2026-12-17",
-          "embed": "https://www.youtube.com/embed/0Y-GP4aFUoA",
-          "url": "https://www.youtube.com/shorts/0Y-GP4aFUoA"
+          "thumbnail": "https://i.ytimg.com/vi/Xk0ft6J2EHA/hqdefault.jpg",
+          "published": "2026-12-21",
+          "embed": "https://www.youtube.com/embed/Xk0ft6J2EHA",
+          "url": "https://www.youtube.com/shorts/Xk0ft6J2EHA"
         }
       ]
     }
