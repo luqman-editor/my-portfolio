@@ -1,13 +1,49 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "categories": [
+    {
+      "id": "PLLyYxW9i-Ruw",
+      "name": "Interior Designs",
+      "emoji": "▶️",
+      "slug": "interior-designs",
+      "count": 1,
+      "videos": [
+        {
+          "id": "U5v7JXAQK6U",
+          "title": "NewBeauty InteriorDesign Edit",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/U5v7JXAQK6U/hqdefault.jpg",
+          "published": "2026-12-24",
+          "embed": "https://www.youtube.com/embed/U5v7JXAQK6U",
+          "url": "https://www.youtube.com/shorts/U5v7JXAQK6U"
+        }
+      ]
+    },
     {
       "id": "PLNtmkGTARAzM",
       "name": "Before Vs After",
       "emoji": "▶️",
       "slug": "before-vs-after",
-      "count": 1,
+      "count": 3,
       "videos": [
+        {
+          "id": "nSzCoPaScLA",
+          "title": "RealEstate Edit BA",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/nSzCoPaScLA/hqdefault.jpg",
+          "published": "2026-12-24",
+          "embed": "https://www.youtube.com/embed/nSzCoPaScLA",
+          "url": "https://www.youtube.com/shorts/nSzCoPaScLA"
+        },
+        {
+          "id": "6Uc4ircwce0",
+          "title": "Interior Design Edit BA",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/6Uc4ircwce0/hqdefault.jpg",
+          "published": "2026-12-24",
+          "embed": "https://www.youtube.com/embed/6Uc4ircwce0",
+          "url": "https://www.youtube.com/shorts/6Uc4ircwce0"
+        },
         {
           "id": "SGSYraeUNXE",
           "title": "My latest edit for my client #editing #behindtheedit #fyp",
@@ -81,6 +117,15 @@
       "count": 3,
       "videos": [
         {
+          "id": "Gm4aIFU2nhw",
+          "title": "WestValley Edit",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/Gm4aIFU2nhw/hqdefault.jpg",
+          "published": "2026-12-21",
+          "embed": "https://www.youtube.com/embed/Gm4aIFU2nhw",
+          "url": "https://www.youtube.com/shorts/Gm4aIFU2nhw"
+        },
+        {
           "id": "BVDixvwQDJQ",
           "title": "Varsity Luxury Edit",
           "description": "",
@@ -97,15 +142,6 @@
           "published": "2026-08-30",
           "embed": "https://www.youtube.com/embed/cGz7cW6yQHY",
           "url": "https://www.youtube.com/shorts/cGz7cW6yQHY"
-        },
-        {
-          "id": "Gm4aIFU2nhw",
-          "title": "WestValley Edit",
-          "description": "",
-          "thumbnail": "https://i.ytimg.com/vi/Gm4aIFU2nhw/hqdefault.jpg",
-          "published": "2026-12-21",
-          "embed": "https://www.youtube.com/embed/Gm4aIFU2nhw",
-          "url": "https://www.youtube.com/shorts/Gm4aIFU2nhw"
         }
       ]
     },
@@ -114,7 +150,7 @@
       "name": "Informative",
       "emoji": "📚",
       "slug": "informative",
-      "count": 8,
+      "count": 9,
       "videos": [
         {
           "id": "0Y-GP4aFUoA",
@@ -187,6 +223,15 @@
           "published": "2026-12-21",
           "embed": "https://www.youtube.com/embed/Xk0ft6J2EHA",
           "url": "https://www.youtube.com/shorts/Xk0ft6J2EHA"
+        },
+        {
+          "id": "SpWJjBow6gM",
+          "title": "InternShip Output  #davinciresolve",
+          "description": "InternShip Output  #davinciresolve",
+          "thumbnail": "https://i.ytimg.com/vi/SpWJjBow6gM/hqdefault.jpg",
+          "published": "2026-12-24",
+          "embed": "https://www.youtube.com/embed/SpWJjBow6gM",
+          "url": "https://www.youtube.com/shorts/SpWJjBow6gM"
         }
       ]
     }
