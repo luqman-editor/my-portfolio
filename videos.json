@@ -24,8 +24,26 @@
       "name": "Before Vs After",
       "emoji": "▶️",
       "slug": "before-vs-after",
-      "count": 3,
+      "count": 5,
       "videos": [
+        {
+          "id": "qiCTq1m2lrs",
+          "title": "30 Day Crash Course",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/qiCTq1m2lrs/hqdefault.jpg",
+          "published": "2026-12-27",
+          "embed": "https://www.youtube.com/embed/qiCTq1m2lrs",
+          "url": "https://www.youtube.com/shorts/qiCTq1m2lrs"
+        },
+        {
+          "id": "tmkwx5gfwPw",
+          "title": "Gemini Models (Client Edit)",
+          "description": "#informative  #tech #educational #editing #beforeandafter",
+          "thumbnail": "https://i.ytimg.com/vi/tmkwx5gfwPw/hqdefault.jpg",
+          "published": "2026-12-27",
+          "embed": "https://www.youtube.com/embed/tmkwx5gfwPw",
+          "url": "https://www.youtube.com/shorts/tmkwx5gfwPw"
+        },
         {
           "id": "nSzCoPaScLA",
           "title": "RealEstate Edit BA",
@@ -150,8 +168,26 @@
       "name": "Informative",
       "emoji": "📚",
       "slug": "informative",
-      "count": 9,
+      "count": 11,
       "videos": [
+        {
+          "id": "SpWJjBow6gM",
+          "title": "InternShip Output  #davinciresolve",
+          "description": "InternShip Output  #davinciresolve",
+          "thumbnail": "https://i.ytimg.com/vi/SpWJjBow6gM/hqdefault.jpg",
+          "published": "2026-12-24",
+          "embed": "https://www.youtube.com/embed/SpWJjBow6gM",
+          "url": "https://www.youtube.com/shorts/SpWJjBow6gM"
+        },
+        {
+          "id": "Xk0ft6J2EHA",
+          "title": "SkyDive",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/Xk0ft6J2EHA/hqdefault.jpg",
+          "published": "2026-12-21",
+          "embed": "https://www.youtube.com/embed/Xk0ft6J2EHA",
+          "url": "https://www.youtube.com/shorts/Xk0ft6J2EHA"
+        },
         {
           "id": "0Y-GP4aFUoA",
           "title": "Resume keywords",
@@ -216,22 +252,22 @@
           "url": "https://www.youtube.com/shorts/ZiBjJnQTVvE"
         },
         {
-          "id": "Xk0ft6J2EHA",
-          "title": "SkyDive",
-          "description": "",
-          "thumbnail": "https://i.ytimg.com/vi/Xk0ft6J2EHA/hqdefault.jpg",
-          "published": "2026-12-21",
-          "embed": "https://www.youtube.com/embed/Xk0ft6J2EHA",
-          "url": "https://www.youtube.com/shorts/Xk0ft6J2EHA"
+          "id": "mhgrOq8fZmI",
+          "title": "Gemini Models Edited",
+          "description": "#informative  #editing  #educational",
+          "thumbnail": "https://i.ytimg.com/vi/mhgrOq8fZmI/hqdefault.jpg",
+          "published": "2026-12-27",
+          "embed": "https://www.youtube.com/embed/mhgrOq8fZmI",
+          "url": "https://www.youtube.com/shorts/mhgrOq8fZmI"
         },
         {
-          "id": "SpWJjBow6gM",
-          "title": "InternShip Output  #davinciresolve",
-          "description": "InternShip Output  #davinciresolve",
-          "thumbnail": "https://i.ytimg.com/vi/SpWJjBow6gM/hqdefault.jpg",
-          "published": "2026-12-24",
-          "embed": "https://www.youtube.com/embed/SpWJjBow6gM",
-          "url": "https://www.youtube.com/shorts/SpWJjBow6gM"
+          "id": "2-vqBpocUXc",
+          "title": "InternShip Output",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/2-vqBpocUXc/hqdefault.jpg",
+          "published": "2026-12-27",
+          "embed": "https://www.youtube.com/embed/2-vqBpocUXc",
+          "url": "https://www.youtube.com/shorts/2-vqBpocUXc"
         }
       ]
     }
