@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "categories": [
     {
       "id": "PLLyYxW9i-Ruw",
@@ -24,8 +24,17 @@
       "name": "Before Vs After",
       "emoji": "▶️",
       "slug": "before-vs-after",
-      "count": 5,
+      "count": 6,
       "videos": [
+        {
+          "id": "3xpdGkErLp4",
+          "title": "RealEstate Edit 3",
+          "description": "",
+          "thumbnail": "https://i.ytimg.com/vi/3xpdGkErLp4/hqdefault.jpg",
+          "published": "2026-12-30",
+          "embed": "https://www.youtube.com/embed/3xpdGkErLp4",
+          "url": "https://www.youtube.com/shorts/3xpdGkErLp4"
+        },
         {
           "id": "qiCTq1m2lrs",
           "title": "30 Day Crash Course",
